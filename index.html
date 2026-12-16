@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172b4d">
+<meta name="description" content="Entraînement aux questions de connaissance de l'examen civique – Carte de résident.">
+<title>Civique Révision — CR</title>
+<style>
+:root{--ink:#172b4d;--muted:#667085;--paper:#f5f7fb;--card:#fff;--line:#e4e9f1;--blue:#2457c5;--blue2:#eaf0ff;--green:#147d55;--greenbg:#e9f7f0;--red:#b93838;--redbg:#fff0ef;--gold:#a86a08;--shadow:0 12px 35px rgba(23,43,77,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,select{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid #9db8ff;outline-offset:2px}
+.top{background:var(--ink);color:#fff;padding:18px max(20px,calc((100vw - 1080px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:800;letter-spacing:-.03em;font-size:19px}.brand span{color:#9db8ff}.top small{color:#c6d2e7}
+main{max-width:1080px;margin:34px auto;padding:0 20px 60px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:800;color:var(--blue)}h1{font-size:clamp(28px,5vw,42px);line-height:1.12;letter-spacing:-.04em;margin:8px 0 12px}h2{font-size:22px;letter-spacing:-.025em;margin:0 0 8px}p{margin:0 0 12px}.muted{color:var(--muted)}.hero{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px}.hero p{max-width:620px;color:var(--muted)}.tag{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:#e9eef8;color:#344968;font-size:12px;font-weight:750;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}.wide{grid-column:span 8}.side{grid-column:span 4}.full{grid-column:1/-1}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.stat{background:#f7f9fc;border:1px solid var(--line);border-radius:13px;padding:13px}.stat strong{display:block;font-size:23px;letter-spacing:-.04em}.stat span{font-size:12px;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.btn{border:0;border-radius:11px;padding:11px 16px;font-weight:750;background:var(--blue);color:white}.btn:hover{filter:brightness(.96)}.btn.secondary{background:#eef2f8;color:var(--ink)}.btn.ghost{background:transparent;color:var(--blue);border:1px solid var(--line)}.btn.danger{background:#fff0ef;color:var(--red)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.theme-list{display:grid;gap:9px;margin-top:15px}.theme-item{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;font-size:14px}.theme-item b{font-variant-numeric:tabular-nums}
+label{display:block;font-size:13px;font-weight:750;margin:14px 0 6px}select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.hidden{display:none!important}.quiz-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}.progress{height:7px;background:#e8edf5;border-radius:9px;overflow:hidden;margin:12px 0 22px}.progress>div{height:100%;background:var(--blue);width:0;transition:width .2s}.qmeta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.qtext{font-size:clamp(19px,3vw,24px);font-weight:760;line-height:1.35;letter-spacing:-.025em;margin:18px 0}.answers{display:grid;gap:10px}.answer{display:flex;align-items:flex-start;gap:12px;text-align:left;width:100%;padding:14px;border:1px solid var(--line);background:#fff;border-radius:12px;color:var(--ink);line-height:1.45}.answer:hover:not(:disabled){border-color:#9bb4ee;background:#f8faff}.letter{flex:0 0 28px;height:28px;border-radius:8px;background:#eef2f8;display:grid;place-items:center;font-size:13px;font-weight:800}.answer.correct{border-color:#82c9a7;background:var(--greenbg)}.answer.correct .letter{background:#c9eedc;color:var(--green)}.answer.wrong{border-color:#e6a09a;background:var(--redbg)}.answer.wrong .letter{background:#f8d7d4;color:var(--red)}.feedback{margin-top:16px;padding:15px;border-radius:12px;background:#f4f6fa;border:1px solid var(--line)}.feedback.good{background:var(--greenbg);border-color:#b7e4cc}.feedback.bad{background:var(--redbg);border-color:#f0c2bd}.feedback strong{display:block;margin-bottom:4px}.quiz-actions{display:flex;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}
+.timer{font-weight:800;font-variant-numeric:tabular-nums;background:#fff4dc;color:#81510a;padding:7px 11px;border-radius:9px}.result-score{font-size:48px;line-height:1;font-weight:850;letter-spacing:-.06em}.review-row{padding:14px 0;border-bottom:1px solid var(--line)}.review-row:last-child{border:0}.review-row small{color:var(--muted)}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.notice{font-size:12px;color:var(--muted);margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:760px){main{margin:24px auto}.hero{display:block}.hero .tag{margin-top:10px}.wide,.side{grid-column:1/-1}.statrow{grid-template-columns:repeat(3,1fr)}.card{padding:18px}.top{padding:15px 20px}}
+@media(max-width:400px){.statrow{grid-template-columns:1fr 1fr}.quiz-head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">Civique <span>Révision</span></div><small>Entraînement · CR</small></header>
+<main>
+<section id="home">
+ <div class="hero"><div><div class="eyebrow">Votre espace de révision</div><h1>Avancez à votre rythme.</h1><p>Entraînez-vous avec la banque de questions de connaissance pour la carte de résident. Les réponses sont mélangées à chaque question.</p></div><span class="tag">Banque CR · 209 questions</span></div>
+ <div class="grid">
+  <article class="card wide"><div class="eyebrow">Commencer</div><h2>Choisissez votre entraînement</h2><p class="muted">Une séance courte, une révision ciblée ou une simulation chronométrée.</p>
+   <label for="theme">Thème</label><select id="theme"><option value="">Tous les thèmes</option></select>
+   <label for="count">Nombre de questions</label><select id="count"><option value="10">10 questions</option><option value="20">20 questions</option><option value="30">30 questions</option><option value="all">Toutes les questions disponibles</option></select>
+   <div class="actions"><button class="btn" id="startQuick">Démarrer</button><button class="btn secondary" id="startNew">Questions jamais vues</button><button class="btn ghost" id="startExam">Simulation 40 questions</button></div>
+   <div class="statrow"><div class="stat"><strong id="seenStat">0</strong><span>questions vues</span></div><div class="stat"><strong id="mistakeStat">0</strong><span>à revoir</span></div><div class="stat"><strong id="successStat">—</strong><span>réussite globale</span></div></div>
+  </article>
+  <aside class="card side"><div class="eyebrow">Vos révisions</div><h2>Par thème</h2><div id="themeStats" class="theme-list"></div></aside>
+  <article class="card full"><div class="eyebrow">Votre progression</div><h2>Reprendre les questions à revoir</h2><p class="muted">Les résultats sont enregistrés uniquement dans ce navigateur.</p><div class="actions"><button class="btn secondary" id="startMistakes">Réviser mes erreurs</button><button class="btn ghost" id="showStats">Voir les résultats</button><button class="btn ghost" id="export">Exporter ma progression</button><button class="btn ghost" id="importBtn">Importer une sauvegarde</button><input id="importFile" type="file" accept="application/json" class="hidden"></div><div class="notice">Cette version fonctionne sans compte et sans serveur. La progression reste sur cet appareil et ce navigateur. Pensez à exporter une sauvegarde si vous changez d'appareil.</div></article>
+ </div>
+</section>
+<section id="quiz" class="hidden">
+ <div class="quiz-head"><div><div class="eyebrow" id="modeLabel">Entraînement</div><div class="qmeta"><span class="tag" id="themeLabel"></span><span class="muted" id="qCounter"></span></div></div><div id="timer" class="timer hidden">45:00</div></div>
+ <div class="progress"><div id="progressBar"></div></div>
+ <article class="card"><div class="qmeta"><span class="tag" id="qid"></span><span class="muted">Choisissez une réponse</span></div><div class="qtext" id="questionText"></div><div class="answers" id="answers"></div><div id="feedback" class="feedback hidden" aria-live="polite"></div><div class="quiz-actions"><button class="btn ghost" id="quit">Quitter</button><button class="btn" id="next" disabled>Question suivante</button></div></article>
+</section>
+<section id="results" class="hidden">
+ <article class="card"><div class="eyebrow">Fin de la séance</div><h1 id="resultTitle">Résultat</h1><div class="result-score" id="score"></div><p class="muted" id="scoreSub"></p><div class="statrow"><div class="stat"><strong id="rightCount"></strong><span>bonnes réponses</span></div><div class="stat"><strong id="wrongCount"></strong><span>réponses incorrectes</span></div><div class="stat"><strong id="blankCount"></strong><span>sans réponse</span></div></div><div class="actions"><button class="btn" id="retryMistakes">Réviser les erreurs de cette séance</button><button class="btn secondary" id="backHome">Retour à l'accueil</button></div></article>
+ <article class="card" style="margin-top:16px"><h2>Correction</h2><div id="corrections"></div></article>
+</section>
+<section id="stats" class="hidden">
+ <article class="card"><div class="eyebrow">Suivi personnel</div><h1>Vos résultats</h1><p class="muted">Statistiques enregistrées localement dans ce navigateur.</p><div id="statsContent"></div><div class="actions"><button class="btn secondary" id="statsHome">Retour</button><button class="btn ghost" id="resetProgress">Réinitialiser la progression</button></div></article>
+</section>
+</main>
+<script>
+const BANK_URL='data/questions-cr.json', STORAGE_KEY='civique-revision-cr-v1';
+let bank=[], progress=loadProgress(), session=null, timerHandle=null, remaining=2700;
+const $=id=>document.getElementById(id);
+function loadProgress(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY))||{questions:{},sessions:[]}}catch{return {questions:{},sessions:[]}}}
+function saveProgress(){localStorage.setItem(STORAGE_KEY,JSON.stringify(progress))}
+function qstate(id){return progress.questions[id]||(progress.questions[id]={seen:0,correct:0,wrong:0,streak:0,needsReview:false})}
+function shuffle(a){let x=[...a];for(let i=x.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function show(id){['home','quiz','results','stats'].forEach(x=>$(x).classList.toggle('hidden',x!==id));window.scrollTo(0,0)}
+function available(){let t=$('theme').value;return bank.filter(q=>!t||q.theme===t)}
+function renderHome(){
+ let themes=[...new Set(bank.map(q=>q.theme))];
+ $('theme').innerHTML='<option value="">Tous les thèmes</option>'+themes.map(t=>`<option value="${escapeHTML(t)}">${escapeHTML(t)}</option>`).join('');
+ $('themeStats').innerHTML=themes.map(t=>`<div class="theme-item"><span>${escapeHTML(t)}</span><b>${bank.filter(q=>q.theme===t).length}</b></div>`).join('');
+ let states=Object.values(progress.questions),seen=states.filter(x=>x.seen>0).length,wrong=states.filter(x=>x.needsReview).length,attempts=states.reduce((n,x)=>n+x.correct+x.wrong,0),correct=states.reduce((n,x)=>n+x.correct,0);
+ $('seenStat').textContent=seen;$('mistakeStat').textContent=wrong;$('successStat').textContent=attempts?Math.round(correct/attempts*100)+'%':'—';
+}
+function start(mode){
+ clearInterval(timerHandle);
+ let pool=available();
+ if(mode==='new')pool=pool.filter(q=>!qstate(q.id).seen);
+ if(mode==='mistakes')pool=pool.filter(q=>qstate(q.id).needsReview);
+ if(!pool.length){alert(mode==='mistakes'?'Aucune erreur à revoir dans cette sélection.':'Il n’y a plus de question disponible dans cette sélection.');return}
+ let n=mode==='exam'?Math.min(40,pool.length):mode==='quick'?$('count').value==='all'?pool.length:Math.min(Number($('count').value),pool.length):Math.min(10,pool.length);
+ let chosen=shuffle(pool).slice(0,n);
+ session={mode,items:chosen.map(q=>({q,options:shuffle(q.options),answer:null,submitted:false})),index:0,started:Date.now()};
+ if(mode==='exam'){remaining=2700;$('timer').classList.remove('hidden');runTimer()}else $('timer').classList.add('hidden');
+ $('modeLabel').textContent=({quick:'Entraînement',new:'Questions jamais vues',mistakes:'Révision des erreurs',exam:'Simulation chronométrée'})[mode];
+ show('quiz');renderQuestion();
+}
+function runTimer(){updateTimer();timerHandle=setInterval(()=>{remaining--;updateTimer();if(remaining<=0){clearInterval(timerHandle);finish(true)}},1000)}
+function updateTimer(){$('timer').textContent=Math.floor(remaining/60).toString().padStart(2,'0')+':'+(remaining%60).toString().padStart(2,'0')}
+function renderQuestion(){
+ let item=session.items[session.index],q=item.q;
+ $('themeLabel').textContent=q.theme;$('qid').textContent=q.id.toUpperCase();$('qCounter').textContent=`Question ${session.index+1} sur ${session.items.length}`;
+ $('progressBar').style.width=((session.index)/session.items.length*100)+'%';$('questionText').textContent=q.question;
+ $('answers').innerHTML='';$('feedback').classList.add('hidden');$('next').disabled=true;
+ item.options.forEach((o,i)=>{let b=document.createElement('button');b.className='answer';b.innerHTML=`<span class="letter">${'ABCD'[i]}</span><span>${escapeHTML(o.text)}</span>`;b.addEventListener('click',()=>choose(i));$('answers').appendChild(b)});
+ if(item.submitted)restoreAnswer();
+ $('next').textContent=session.index===session.items.length-1?'Voir le résultat':'Question suivante';
+}
+function choose(i){
+ let item=session.items[session.index];if(item.submitted||session.mode==='exam'&&item.answer!==null)return;
+ item.answer=i;
+ if(session.mode==='exam'){$('answers').querySelectorAll('button').forEach((b,j)=>{b.disabled=true;if(j===i)b.style.borderColor='#9bb4ee'});$('next').disabled=false;return}
+ submitCurrent();
+}
+function submitCurrent(){
+ let item=session.items[session.index],q=item.q;if(item.submitted)return;item.submitted=true;
+ let chosen=item.answer===null?null:item.options[item.answer],correct=item.options.find(o=>o.correct);
+ let st=qstate(q.id);st.seen++;if(chosen&&chosen.correct){st.correct++;st.streak++;if(st.streak>=2)st.needsReview=false}else{st.wrong++;st.streak=0;st.needsReview=true}
+ saveProgress();
+ [...$('answers').children].forEach((b,i)=>{b.disabled=true;if(item.options[i].correct)b.classList.add('correct');else if(i===item.answer)b.classList.add('wrong')});
+ $('feedback').className='feedback '+(chosen&&chosen.correct?'good':'bad');$('feedback').innerHTML=`<strong>${chosen&&chosen.correct?'Bonne réponse':'Réponse incorrecte'}</strong><div>${escapeHTML(q.explanation)}</div>`;
+ $('feedback').classList.remove('hidden');$('next').disabled=false;
+}
+function restoreAnswer(){
+ let item=session.items[session.index],q=item.q;
+ [...$('answers').children].forEach((b,i)=>{b.disabled=true;if(item.options[i].correct)b.classList.add('correct');else if(i===item.answer)b.classList.add('wrong')});
+ let chosen=item.answer===null?null:item.options[item.answer];$('feedback').className='feedback '+(chosen&&chosen.correct?'good':'bad');$('feedback').innerHTML=`<strong>${chosen&&chosen.correct?'Bonne réponse':'Réponse incorrecte'}</strong><div>${escapeHTML(q.explanation)}</div>`;$('feedback').classList.remove('hidden');$('next').disabled=false;
+}
+function next(){
+ let item=session.items[session.index];
+ if(session.mode!=='exam'&&!item.submitted)return;
+ if(session.mode==='exam'&&item.answer!==null&&!item.submitted){item.submitted=true}
+ if(session.index<session.items.length-1){session.index++;renderQuestion()}else finish(false);
+}
+function finish(timeout=false){
+ clearInterval(timerHandle);
+ if(session.mode==='exam'){
+  session.items.forEach(item=>{if(item.submitted)return;let q=item.q,chosen=item.answer===null?null:item.options[item.answer],st=qstate(q.id);st.seen++;if(chosen&&chosen.correct){st.correct++;st.streak++}else{st.wrong++;st.streak=0;st.needsReview=true}item.submitted=true});
+  saveProgress();
+ }
+ let right=session.items.filter(i=>i.answer!==null&&i.options[i.answer].correct).length;
+ let wrong=session.items.filter(i=>i.answer!==null&&!i.options[i.answer].correct).length;
+ let blank=session.items.length-right-wrong,percent=Math.round(right/session.items.length*100);
+ progress.sessions.push({date:new Date().toISOString(),mode:session.mode,total:session.items.length,right,wrong,blank});progress.sessions=progress.sessions.slice(-50);saveProgress();
+ $('resultTitle').textContent=session.mode==='exam'?(percent>=80?'Simulation réussie':'Simulation terminée'):'Séance terminée';
+ $('score').textContent=`${right}/${session.items.length}`;$('scoreSub').textContent=`${percent}% de bonnes réponses${timeout?' · Temps écoulé':''}`;
+ $('rightCount').textContent=right;$('wrongCount').textContent=wrong;$('blankCount').textContent=blank;
+ $('retryMistakes').classList.toggle('hidden',!session.items.some(i=>i.answer===null||!i.options[i.answer]?.correct));
+ $('corrections').innerHTML=session.items.map((it,i)=>{let c=it.options.find(o=>o.correct),a=it.answer===null?null:it.options[it.answer];return `<div class="review-row"><small>${i+1}. ${escapeHTML(it.q.id)} · ${escapeHTML(it.q.theme)}</small><p><b>${escapeHTML(it.q.question)}</b></p><p>${a&&a.correct?'✓':'✕'} Votre réponse : ${a?escapeHTML(a.text):'Sans réponse'}</p><p><b>Réponse attendue :</b> ${escapeHTML(c.text)}</p><p class="muted">${escapeHTML(it.q.explanation)}</p></div>`}).join('');
+ show('results');renderHome();
+}
+$('startQuick').onclick=()=>start('quick');$('startNew').onclick=()=>start('new');$('startExam').onclick=()=>start('exam');$('startMistakes').onclick=()=>start('mistakes');
+$('next').onclick=()=>{if(session.mode!=='exam'&&!session.items[session.index].submitted)return;next()};
+$('quit').onclick=()=>{if(confirm('Quitter cette séance ? Les réponses déjà validées restent enregistrées.')){clearInterval(timerHandle);show('home')}};
+$('backHome').onclick=()=>{show('home');renderHome()};$('statsHome').onclick=()=>show('home');
+$('retryMistakes').onclick=()=>{let ids=session.items.filter(i=>i.answer===null||!i.options[i.answer]?.correct).map(i=>i.q.id);let pool=bank.filter(q=>ids.includes(q.id));if(!pool.length)return;session={mode:'mistakes',items:shuffle(pool).map(q=>({q,options:shuffle(q.options),answer:null,submitted:false})),index:0};$('modeLabel').textContent='Révision des erreurs';$('timer').classList.add('hidden');show('quiz');renderQuestion()};
+$('showStats').onclick=()=>{let s=Object.entries(progress.questions),seen=s.filter(([id,v])=>v.seen>0).length,needs=s.filter(([id,v])=>v.needsReview);$('statsContent').innerHTML=`<div class="statrow"><div class="stat"><strong>${seen}</strong><span>questions vues</span></div><div class="stat"><strong>${needs.length}</strong><span>à revoir</span></div><div class="stat"><strong>${progress.sessions.length}</strong><span>séances terminées</span></div></div><h2 style="margin-top:24px">Questions à revoir</h2>${needs.length?needs.map(([id])=>{let q=bank.find(x=>x.id===id);return `<div class="review-row">${escapeHTML(id)} — ${escapeHTML(q?.question||'')}</div>`}).join(''):'<p class="muted">Aucune question à revoir.</p>'}`;show('stats')};
+$('export').onclick=()=>{let blob=new Blob([JSON.stringify({app:'civique-revision-cr',version:1,progress},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='civique-revision-sauvegarde.json';a.click();URL.revokeObjectURL(a.href)};
+$('importBtn').onclick=()=>$('importFile').click();
+$('importFile').onchange=async e=>{try{let data=JSON.parse(await e.target.files[0].text());if(data.app!=='civique-revision-cr'||!data.progress?.questions)throw Error('Fichier non reconnu');if(confirm('Remplacer la progression actuelle par cette sauvegarde ?')){progress=data.progress;saveProgress();renderHome();alert('Progression importée.')}}catch(err){alert('Impossible d’importer ce fichier : '+err.message)}e.target.value=''};
+$('resetProgress').onclick=()=>{if(prompt('Pour confirmer, tapez REINITIALISER')==='REINITIALISER'){progress={questions:{},sessions:[]};saveProgress();renderHome();$('statsContent').innerHTML='<p>Progression réinitialisée.</p>'}};
+async function init(){try{let r=await fetch(BANK_URL);if(!r.ok)throw Error('Chargement impossible');let data=await r.json();bank=data.questions;renderHome()}catch(e){document.querySelector('main').innerHTML='<article class="card"><h1>Impossible de charger la banque de questions</h1><p>Vérifiez que le dossier du site est bien complet et que vous l’ouvrez via un petit serveur local ou un hébergement web.</p></article>'}}
+init();
+</script>
+</body></html>
